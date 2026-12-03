@@ -39,3 +39,4 @@ You can also paste `sketch.js` into the [p5.js web editor](https://editor.p5js.o
 | Day | Part 1 | Part 2 |
 |-----|:------:|:------:|
 | 1   | ⭐     | ⭐     |
+| 2   | ⭐     |        |
