@@ -8,6 +8,7 @@ Each day has its own folder, with one subfolder per puzzle part:
 
 ```
 day1/
+├── input.txt
 ├── part1/
 │   ├── index.html
 │   └── sketch.js
@@ -16,24 +17,22 @@ day1/
     └── sketch.js
 ```
 
+- `input.txt` — the day's puzzle input, shared by both parts.
 - `sketch.js` — the solution, written as a p5.js sketch (the logic lives in `setup()`).
 - `index.html` — loads p5.js from a CDN and runs the sketch.
 
 ## Running a solution
 
-Solutions read the puzzle input with p5's `loadStrings('input.txt')`, so:
+Solutions read the day's input with p5's `loadStrings('../input.txt')`, so serve the **day** folder over HTTP (browsers block `loadStrings` on `file://`):
 
-1. Put your puzzle input in the part's folder as `input.txt` (e.g. `day1/part1/input.txt`).
-2. Serve the folder over HTTP (browsers block `loadStrings` on `file://`), for example:
-   ```bash
-   cd day1/part1
-   python -m http.server
-   ```
-3. Open http://localhost:8000 and check the browser console for the answer.
+```bash
+cd day1
+python -m http.server
+```
 
-You can also paste `sketch.js` into the [p5.js web editor](https://editor.p5js.org) and upload `input.txt` there.
+Then open http://localhost:8000/part1/ or http://localhost:8000/part2/ and check the browser console for the answer.
 
-> Puzzle inputs are not committed — Advent of Code asks that inputs not be shared publicly.
+You can also paste `sketch.js` into the [p5.js web editor](https://editor.p5js.org), upload `input.txt` there and change the path to `'input.txt'`.
 
 ## Progress
 

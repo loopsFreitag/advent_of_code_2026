@@ -1,5 +1,5 @@
 async function setup() {
-  let lines = await loadStrings('input.txt');
+  let lines = await loadStrings('../input.txt');
   let apparences = {}
 
   for (let i = 0; i < lines.length; i++){
